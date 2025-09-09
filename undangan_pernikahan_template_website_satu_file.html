@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Undangan Pernikahan – Ari & Dian</title>
+  <meta name="description" content="Undangan pernikahan digital – Ari Anggara & Dian Nopita" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent:#b48b22;
+      --bg:#f8f5f1;
+      --text:#2b2b2b;
+      --muted:#6f6f6f;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{font-family: Inter, system-ui, Arial, sans-serif;color:var(--text);background:var(--bg);line-height:1.7;}
+    h1,h2,h3,h4{font-family: 'Playfair Display', serif; margin:0 0 .5rem}
+    h1{font-size:clamp(2rem,5vw,3.25rem)}
+    h2{font-size:clamp(1.5rem,3.5vw,2.25rem)}
+    p{margin:.25rem 0 .75rem}
+    a{color:var(--accent);text-decoration:none}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.1rem;border:1px solid var(--accent);color:white;background:var(--accent);border-radius:14px;font-weight:600;cursor:pointer;transition:.2s;}
+    .btn.ghost{background:transparent;color:var(--accent)}
+    .btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,0,0,.08)}
+    .container{width:min(1024px,92%);margin-inline:auto}
+    .card{background:#fff;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.06);padding:24px}
+    .nav{position:sticky;top:0;backdrop-filter:saturate(180%) blur(8px);background:rgba(255,255,255,.75);z-index:50;border-bottom:1px solid rgba(0,0,0,.06)}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0}
+    .nav a{font-weight:600;margin:0 8px;color:var(--text)}
+    .nav a:hover{color:var(--accent)}
+    .hero{position:relative;min-height:70vh;display:grid;place-items:center;overflow:hidden;color:#fff}
+    .hero::before{content:"";position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=1920&auto=format&fit=crop') center/cover no-repeat;filter:brightness(.55)}
+    .hero > .content{position:relative;text-align:center;padding:80px 16px}
+    .hero .names{font-size:clamp(2rem,7vw,4.5rem);letter-spacing:.5px}
+    .hero .date{opacity:.95;font-weight:600;margin-top:.5rem}
+    .hero .scroll{margin-top:16px}
+    section{padding:56px 0}
+    .center{text-align:center}
+    .muted{color:var(--muted)}
+    .grid{display:grid;gap:22px}
+    @media(min-width:760px){.grid.cols-2{grid-template-columns:1fr 1fr}}
+    .countdown{display:flex;justify-content:center;gap:12px;margin-top:12px}
+    .timebox{min-width:86px}
+    .timebox .num{font-size:2rem;font-weight:800}
+    .timebox .lbl{font-size:.8rem;color:var(--muted)}
+    .gallery{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+    .gallery img{width:100%;height:220px;object-fit:cover;border-radius:16px}
+    footer{padding:28px 0 56px;color:#555;text-align:center}
+    .audio-toggle{position:fixed;right:16px;bottom:16px;z-index:60}
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div style="font-weight:800;color:var(--accent);letter-spacing:.5px">A&D Wedding</div>
+      <div>
+        <a href="#home">Home</a>
+        <a href="#couple">Mempelai</a>
+        <a href="#event">Acara</a>
+        <a href="#rsvp">RSVP</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#location">Lokasi</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="content container">
+      <p class="muted" style="letter-spacing:.2em;text-transform:uppercase">Undangan Pernikahan</p>
+      <h1 class="names">Ari Anggara & Dian Nopita</h1>
+      <p class="date">Selasa, 16 September 2025 • Pukul 10:00 WIB</p>
+      <p class="muted">Kepada Yth. Bapak/Ibu/Saudara/i, mohon doa restu dan kehadirannya.</p>
+      <div class="scroll"><a class="btn ghost" href="#event">Lihat Detail Acara</a></div>
+    </div>
+  </header>
+
+  <section class="container">
+    <div class="card center">
+      <h2>Assalamu'alaikum Warahmatullahi Wabarakatuh</h2>
+      <p>Dengan memohon rahmat dan ridho Allah Subhanahu Wa Ta'ala, kami bermaksud menyelenggarakan akad dan resepsi pernikahan putra-putri kami.</p>
+    </div>
+  </section>
+
+  <section id="couple" class="container">
+    <div class="grid cols-2">
+      <div class="card center">
+        <h2>Ari Anggara</h2>
+        <p class="muted">Putra dari Bpk. [Ayah Ari] & Ibu [Ibu Ari]</p>
+        <p class="muted">Kp. Nangoh</p>
+      </div>
+      <div class="card center">
+        <h2>Dian Nopita</h2>
+        <p class="muted">Putri dari Bpk. [Ayah Dian] & Ibu [Ibu Dian]</p>
+        <p class="muted">Kp. Nangoh</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="event" class="container">
+    <div class="card">
+      <div class="grid cols-2" style="align-items:center">
+        <div>
+          <h2>Detail Acara</h2>
+          <p><strong>Akad</strong><br>Selasa, 16 September 2025 • Pukul 10:00 WIB</p>
+          <p><strong>Resepsi</strong><br>Selasa, 16 September 2025 • Pukul 11:00 – 14:00 WIB</p>
+          <p><strong>Tempat</strong><br>Kp. Nangoh</p>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+            <a class="btn" id="btn-add-calendar" href="#">Tambah ke Kalender</a>
+            <a class="btn ghost" id="btn-open-maps" href="#">Buka Google Maps</a>
+          </div>
+        </div>
+        <div class="center">
+          <h2>Menuju Hari Bahagia</h2>
+          <div id="countdown" class="countdown"></div>
+          <p class="muted" style="margin-top:10px">Sampai jumpa di hari istimewa kami 💛</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rsvp" class="container">
+    <div class="card">
+      <div class="center">
+        <h2>Konfirmasi Kehadiran (RSVP)</h2>
+        <p class="muted">Silakan isi formulir berikut untuk konfirmasi kehadiran.</p>
+      </div>
+      <form id="rsvp-form" class="grid cols-2" style="margin-top:12px">
+        <div>
+          <label>Nama Lengkap</label>
+          <input required name="nama" placeholder="Nama Anda" class="card" style="width:100%;padding:12px" />
+        </div>
+        <div>
+          <label>Jumlah Tamu</label>
+          <input required type="number" min="1" name="jumlah" value="1" class="card" style="width:100%;padding:12px" />
+        </div>
+        <div>
+          <label>Nomor WhatsApp</label>
+          <input name="wa" placeholder="08xxxxxxxxxx" class="card" style="width:100%;padding:12px" />
+        </div>
+        <div>
+          <label>Kehadiran</label>
+          <select name="status" class="card" style="width:100%;padding:12px">
+            <option value="Hadir">Hadir</option>
+            <option value="Tidak Hadir">Tidak Hadir</option>
+            <option value="Ragu-ragu">Ragu-ragu</option>
+          </select>
+        </div>
+        <div class="grid" style="grid-column:1/-1">
+          <label>Ucapan / Doa</label>
+          <textarea name="pesan" rows="3" class="card" style="width:100%;padding:12px" placeholder="Tulis pesan untuk kedua mempelai"></textarea>
+        </div>
+        <div style="grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap">
+          <button type="submit" class="btn">Kirim RSVP</button>
+          <button type="button" id="btn-wa" class="btn ghost">Kirim via WhatsApp</button>
+        </div>
+        <p id="rsvp-msg" class="muted" style="grid-column:1/-1"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="gallery" class="container">
+    <div class="card">
+      <h2 class="center">Galeri Kami</h2>
+      <div class="gallery" style="margin-top:12px">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=800&auto=format&fit=crop" alt="Galeri 1">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=800&auto=format&fit=crop" alt="Galeri 2">
+      </div>
+    </div>
+  </section>
+
+  <section id="location" class="container">
+    <div class="card">
+      <h2 class="center">Lokasi Acara</h2>
+      <p class="center muted">Kp. Nangoh</p>
+      <div style="height:360px;border-radius:16px;overflow:hidden">
+        <iframe id="map-frame" width="100%" height="100%" style="border:0" loading="lazy" allowfullscreen
+          src="https://www.google.com/maps?q=Kp%20Nangoh&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>Terima kasih atas doa dan kehadirannya.</p>
+      <p>© <span id="year"></span> Ari & Dian. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const target = new Date("2025-09-16T10:00:00+07:00").getTime();
+    function tick(){
+      const now = Date.now();
+      const diff = Math.max(0, target - now);
+      const d = Math.floor(diff / (1000*60*60*24));
+      const h = Math.floor((diff % (1000*60*60*24)) / (1000*60*60));
+      const m = Math.floor((diff % (1000*60*60)) / (1000*60));
+      const s = Math.floor((diff % (1000*60)) / 1000);
+      document.getElementById('countdown').innerHTML = `
+        <div class='timebox card'><div class='num'>${d}</div><div class='lbl'>Hari</div></div>
+        <div class='timebox card'><div class='num'>${h}</div><div class='lbl'>Jam</div></div>
+        <div class='timebox card'><div class='num'>${m}</div><div class='lbl'>Menit</div></div>
+        <div class='timebox card'><div class='num'>${s}</div><div class='lbl'>Detik</div></div>`;
+    }
+    tick(); setInterval(tick, 1000);
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
